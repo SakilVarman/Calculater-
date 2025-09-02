@@ -1,0 +1,42 @@
+.calc{
+    width: 30vw;
+    height:70vh;
+    border: 1px solid grey;
+    margin:auto;
+    position: relative;
+    top: 120px;
+    display: grid;
+    gap: 5px;
+    padding: 20px;
+}
+.calc>.from-group{
+    display:flex ;
+    justify-content: space-between;
+    gap: 5px;
+}
+.calc>.from-group>button{
+    width: 25%;
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.calc>.from-group>button:hover{
+    background-color: rgb(190, 183, 183);
+}
+.calc>.from-group>button>input{
+    width: 100px;
+    font-size: 40px;
+    border: 1px solid rgb(187, 187, 187);
+    text-align: end;
+    outline: none;
+    border-radius: 5px;
+    padding-right: 10px;
+}
+.calc>.from-group>.evaluate{
+    color: aliceblue;
+    background-color: rgb(24, 24, 66);
+    font-size: 30px;
+}
+.calc>.from-group>.evaluate:hover{
+    background-color: rgb(80, 80, 133);
+}
